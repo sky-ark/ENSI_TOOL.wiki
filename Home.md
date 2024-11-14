@@ -18,4 +18,8 @@ Don't unzip ! select directly the zip
 
 Add the Rizom's path.
 
+Open the lateral tool panel by pressing **N **
+
+![](https://github.com/sky-ark/ENSI_TOOL/blob/master/wiki/displaypanel.png)
+
 Don't forget to save you .blend before proceeding 
