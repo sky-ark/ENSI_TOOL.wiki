@@ -4,9 +4,13 @@ to install the add-on :
 
 download the zip 
 
+![](https://github.com/sky-ark/ENSI_TOOL/blob/master/wiki/zipdownload.png)
+
 Open Blender
 
 Go to Edit/Settings/Add-ons 
+
+![](https://github.com/sky-ark/ENSI_TOOL/blob/master/wiki/addthezip.png)
 
 Install from Disk..
 
